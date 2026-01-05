@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Button } from "../button";
+import { Button } from "../ui/button";
 import { ActiveLink } from "../active-link";
+import { Logo } from "../logo/logo";
 
 export const Header = () => {
 
@@ -9,7 +10,8 @@ export const Header = () => {
         backdrop-blur supports-[backdrop-filter]:bg-background/0">
             <div className="max-auto max-w-7xl px-4 sm:px-6 lg:px-80">
                 <div className="flex h-16 items-center justify-between">
-                    <Link href="/" className="text-white">Logo</Link>
+                    <Logo />
+
                     <nav className="flex items-center gap-6">
                         <ActiveLink href="/">Inicio</ActiveLink>
                         <ActiveLink href="/blog">Blog</ActiveLink>
