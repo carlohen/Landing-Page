@@ -59,14 +59,13 @@ export default {
 				'heading-sm': ['20px', { lineHeight: '120%', fontWeight: '700' }],
 				'heading-xs': ['16px', { lineHeight: '120%', fontWeight: '700' }],
 
-
 				'body-md': '1rem',
 				'body-sm': '0.875rem',
 				'body-xs': '0.75rem',
 
 
-				'action-md': '1rem',
-				'action-sm': '0.875rem',
+				'action-md': ['16px', { lineHeight: 'normal', fontWeight: '600' }],
+				'action-sm': ['14px', { lineHeight: 'normal', fontWeight: '600' }],
 			}
 
 		}
